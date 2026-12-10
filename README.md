@@ -13,7 +13,16 @@ depression at each data collection point, separated by treatment and control gro
 - 04_render_report.R: orders the report to render
 - Makefile: contains rules for building the report
 
-## How to Generate Final Report
+## How to Build the Image
+To build the image,
+1. Open Docker and make sure the engine is running
+2. Navigate to the project root \
+3. Run `docker build -t elenzie/ibhpc .`
+
+## Link to DockerHub Image
+DockerHub image location: https://hub.docker.com/r/elenzie/ibhpc 
+
+## How to Generate Final Report with Image
 To generate the final report,
 1. Open Docker and make sure the engine is running
 2. Navigate to the project root 
