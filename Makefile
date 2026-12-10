@@ -21,8 +21,19 @@ descriptive_analysis: outputs/table_one.rds outputs/histogram.png outputs/stacke
 
 .PHONY: clean
 clean:
-	rm -f outputs/*.rds outputs/*.png IBH-PC.html README.html
+	rm -f outputs/*.rds outputs/*.png IBH-PC.html README.html report/*.html
 	
 .PHONY: install
 install:
 	Rscript -e "renv::restore(prompt = FALSE)"
+
+.PHONY: windows_report
+windows_report:
+	mkdir -p report
+	docker run -v /"$$(pwd)/report":/home/rstudio/project/report elenzie/ibhpc
+
+.PHONY: mac_report
+mac_report:
+	mkdir -p report
+	docker run -v "$$(pwd)/report":/home/rstudio/project/report elenzie/ibhpc
+
