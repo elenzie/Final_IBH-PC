@@ -15,7 +15,7 @@ To generate the final report,
 1. Open Docker and make sure the engine is running
 2. Navigate to the project root 
 3. Run one of the following options based on your machine:
-      a. Windows: `make windows_report`
+      a. Windows: `make windows_report` \
       b. Mac: `make mac_report`
 
 The final report will be viewable as `IBH-PC.html` in the generated `report` folder
